@@ -1,5 +1,5 @@
 boto==2.38.0
-celery[redis]==3.1.17
+celery[redis]==5.2.2
 cssutils==1.0.1
 django-bitfield==1.7.1
 Django==5.2.16
